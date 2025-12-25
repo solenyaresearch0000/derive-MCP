@@ -1,0 +1,27 @@
+{
+  "name": "mcp-derive",
+  "version": "1.0.0",
+  "description": "MCP server for Derive API (Lyra Finance derivatives trading)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "derive",
+    "lyra",
+    "trading",
+    "derivatives",
+    "options",
+    "perpetuals"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0"
+  }
+}
